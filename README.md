@@ -2,7 +2,7 @@
 
 A React + Django app that helps a truck driver choose the **safest route** by combining forecast weather **at the time the truck will actually be there**, the **load weight**, and **travel time**.
 
-**Live demo:** _add hosted URL_ · **Walkthrough (Loom):** _add Loom URL_
+**Live demo:** https://weather-aware-truck-routing-lovat.vercel.app · **Walkthrough (Loom):** _add Loom URL_
 
 ![Three routes, a simulated storm on the direct corridor and the recommendation to take I-70](docs/screenshots/overview-storm.png)
 
