@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+backend/staticfiles/
+
+# Node
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Env / local
+.env
+.env.*
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# Assessment brief (not part of the submission)
+*.pdf
+
+# Personal recording notes
+LOOM_SCRIPT.md
